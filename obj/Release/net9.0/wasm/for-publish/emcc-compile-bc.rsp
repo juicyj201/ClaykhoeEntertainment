@@ -1,0 +1,4 @@
+-O2
+-v
+-fwasm-exceptions
+-s MAXIMUM_MEMORY=268435456

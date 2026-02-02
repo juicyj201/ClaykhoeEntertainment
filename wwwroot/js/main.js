@@ -1,65 +1,92 @@
-function fadeSection(){
-    const fadeSection = document.querySelectorAll('.fade-section');
-    //const fadeSection = document.getElementsByClassName('fade-section');
-
-    const observerOptions = {
-      threshold: 0.5 // Triggers when 10% of the section is visible
-    };
-
-    const observer = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          // Add the class to start the CSS transition
-          entry.target.classList.add('is-visible');
-
-          // Stop observing the element so it only happens once
-          observer.unobserve(entry.target);
-        }
-      });
-    }, observerOptions);
-
-    if(fadeSection){
-      console.log('Fade section isn\'t null');
-      fadeSection.forEach (section => 
-        {
-            observer.observe(section);
-        });
-    }
+//NEW STUFF AS UPDATE FOR TAILWIND CSS
+const dropZone = document.getElementById('dropZone');
+const fileInput = document.getElementById('fileInput');
+const fileName = document.getElementById('fileName');
+const uploadForm = document.getElementById('uploadForm');
+// dropZone.addEventListener('click', () => fileInput.click());
+dropZone.addEventListener('dragover', (e) => {
+  e.preventDefault();
+  dropZone.classList.add('bg-base-200');
+});
+dropZone.addEventListener('dragleave', () => {
+  dropZone.classList.remove('bg-base-200');
+});
+dropZone.addEventListener('drop', (e) => {
+  e.preventDefault();
+  dropZone.classList.remove('bg-base-200');
+  const files = e.dataTransfer.files;
+  if (files.length > 0) {
+    fileInput.files = files;
+    displayFileName(files[0]);
   }
-
-//playing video
-function loadVids(){
-  const videoEl = document.getElementById('video1');
-  console.log('video tags already has controls: '+videoEl.hasAttribute('controls'));
-  videoEl.setAttribute('controls', '');
-
-  fetch('resources/vids/1.mp4')
-    .then(response => response.blob())
-    .then(videoBlob => {
-      videoBlob
-        playVideoFromBlob(videoBlob);
-    });
-
-    function playVideoFromBlob(videoBlob) {
-      const objectUrl = URL.createObjectURL(videoBlob);
-    
-      // Important: Revoke any existing object URL to prevent memory leaks
-      if (videoEl.currentSrc && videoEl.currentSrc.startsWith('blob:')) {
-          URL.revokeObjectURL(videoEl.currentSrc);
-      }
-    
-      videoEl.src = objectUrl;
-      //videoEl.controls = true;
-      videoEl.load(); // Loads the new source
-      //videoEl.play(); // Optional: automatically start playback
-    }
+});
+fileInput.addEventListener('change', (e) => {
+  if (e.target.files.length > 0) {
+    displayFileName(e.target.files[0]);
+  }
+});
+function displayFileName(file) {
+  fileName.textContent = `Selected: ${file.name} (${(file.size / 1024 / 1024).toFixed(2)} MB)`;
+  fileName.classList.remove('hidden');
 }
-
-function playPause(id) {
-  var vid = document.getElementById(id);
-  if (vid.paused) {
-    vid.play();
+uploadForm.addEventListener('submit', function(e) {
+  e.preventDefault();
+  const random = Math.random();
+  if (random > 0.2) {
+    document.getElementById('uploadSuccessModal').showModal();
+    this.reset();
+    fileName.classList.add('hidden');
   } else {
-    vid.pause();
+    document.getElementById('uploadErrorModal').showModal();
+  }
+});
+
+
+//SHOW MODALS
+function showModal(dialogElement) {
+  if(dialogElement === 'SuccessModal' || dialogElement === 'ErrorModal' || dialogElement === 'UploadSuccessModal' || dialogElement === 'UploadErrorModal'){
+    document.getElementById(dialogElement).showModal();
   }
 }
+
+function closeModal(dialogElement) {
+  if(dialogElement === 'SuccessModal' || dialogElement === 'ErrorModal' || dialogElement === 'UploadSuccessModal' || dialogElement === 'UploadErrorModal'){
+    document.getElementById(dialogElement).closeModal();
+  }
+}
+
+function togglePassword(pass){
+  var x = document.getElementById(pass);
+  if (x.type === "password") {
+    x.type = "text";
+  } else {
+    x.type = "password";
+  }
+}
+
+// LOADING ANIMATION WITH NAME
+document.addEventListener('DOMContentLoaded', function(e){
+  const dropZone1 = document.getElementById('dropZone');
+  const fileInput1 = document.getElementById('fileInput');
+  dropZone1.addEventListener('click', () => fileInput1.click());
+
+  var ownVideos = document.querySelectorAll('iframe');
+    
+  ownVideos.forEach(function(video) {
+      try {
+          // Check if we can access the iframe's content (same-origin policy applies)
+          var iframeDoc = video.contentDocument || video.contentWindow.document;
+          
+          if (iframeDoc && iframeDoc.body) {
+              var frameContent = iframeDoc.body.innerHTML;
+              
+              if (frameContent) {
+                  iframeDoc.body.innerHTML = frameContent.replace(/autoplay/g, '');
+              }
+          }
+      } catch (error) {
+          // If we can't access the iframe content due to CORS/same-origin policy
+          console.warn('Cannot access iframe content:', error.message);
+      }
+  }); 
+});

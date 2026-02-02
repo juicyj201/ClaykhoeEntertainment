@@ -1,0 +1,2 @@
+C:\Users\joshu\Code\ClaykhoeEntertainment\ClaykhoeEnt\obj\Release\net9.0\wasm\for-publish\aot-in\System.ComponentModel.dll
+F84E83AE-B0BB-49A1-9EC9-AC12C69C42CF

@@ -1,0 +1,14 @@
+-Oz
+-v
+-fwasm-exceptions
+-s MAXIMUM_MEMORY=268435456
+-DDISABLE_PERFTRACING_LISTEN_PORTS=1
+-DENABLE_AOT=1
+-DDRIVER_GEN=1
+-DLINK_ICALLS=1
+-DGEN_PINVOKE=1
+-emit-llvm
+"-IC:\Users\joshu\Code\ClaykhoeEntertainment\ClaykhoeEnt\obj\Release\net9.0\wasm\for-publish"
+"-IC:\Program Files\dotnet\packs\Microsoft.NETCore.App.Runtime.Mono.browser-wasm\9.0.11\runtimes\browser-wasm\native\include\mono-2.0"
+"-IC:\Program Files\dotnet\packs\Microsoft.NETCore.App.Runtime.Mono.browser-wasm\9.0.11\runtimes\browser-wasm\native\include\wasm"
+-g

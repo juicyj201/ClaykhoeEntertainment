@@ -1,0 +1,3 @@
+C:\Users\joshu\Code\ClaykhoeEntertainment\ClaykhoeEnt\obj\Release\net9.0\wasm\for-publish\aot-in\System.Net.Primitives.dll
+19162E83-5C89-4699-9294-FD07B8543CE9
+6000001

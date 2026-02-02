@@ -1,0 +1,7 @@
+C:\Users\joshu\Code\ClaykhoeEntertainment\ClaykhoeEnt\obj\Release\net9.0\wasm\for-publish\aot-in\System.Collections.NonGeneric.dll
+59B07039-AEE3-4FF8-AC3F-3EEFF7A4A9ED
+6000001
+6000002
+6000003
+6000004
+6000005

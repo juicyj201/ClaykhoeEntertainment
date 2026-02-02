@@ -1,0 +1,10 @@
+C:\Users\joshu\Code\ClaykhoeEntertainment\ClaykhoeEnt\obj\Release\net9.0\wasm\for-publish\aot-in\Microsoft.IdentityModel.Abstractions.dll
+9E0E7DF6-AE1E-448A-9A69-3A2CD6364C60
+6000003
+6000004
+6000005
+6000006
+6000007
+6000008
+6000009
+600000a

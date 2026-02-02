@@ -1,0 +1,9 @@
+C:\Users\joshu\Code\ClaykhoeEntertainment\ClaykhoeEnt\obj\Release\net9.0\wasm\for-publish\aot-in\System.IO.Pipelines.dll
+D5ECF115-5D0F-48A0-BAE4-EBDBA891DAA6
+6000001
+6000002
+6000003
+6000004
+6000008
+6000009
+600000a

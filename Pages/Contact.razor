@@ -1,20 +1,87 @@
 @page "/Contact"
 
+@using ClaykhoeEnt.Models
+@inject HttpClient client
+@inject IJSRuntime js
+
 <PageTitle>Contact Clayton</PageTitle>
 
-<form>
-  <div class="mb-3">
-    <label for="exampleInputEmail1" class="form-label">Email address</label>
-    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+<div class="min-h-screen flex items-center justify-center px-4 py-12">
+    <div class="w-full max-w-2xl">
+      <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-8 text-orange-400">Get In Touch</h1>
+      <p class="text-center text-gray-300 mb-12 text-base md:text-lg">Have a question or want to book a performance? I'd love to hear from you!</p>
+      <div class="card bg-base-100 shadow-2xl">
+        <div class="card-body p-6 md:p-8 lg:p-10">
+          <EditForm id="contactForm" EditContext="@editContext" OnValidSubmit="@SendMessage" OnInvalidSubmit="@Clear">
+            <DataAnnotationsValidator />
+
+            <div class="form-control mb-4">
+              <label class="label">
+                <span class="label-text text-white md:text-lg">Full Name</span>
+              </label>
+              <InputText @bind-Value="@contact.FullName" placeholder="John Doe" class="input input-bordered w-full" required />
+            </div>
+            <div class="form-control mb-4">
+              <label class="label">
+                <span class="label-text text-white md:text-lg">Email Address</span>
+              </label>
+              <InputText @bind-Value="@contact.EmailAddress" type="email" placeholder="john@example.com" class="input input-bordered w-full" required />
+            </div>
+            <div class="form-control mb-4">
+              <label class="label">
+                <span class="label-text text-white md:text-lg">Phone Number</span>
+              </label>
+              <InputText @bind-Value="@contact.Phone" placeholder="+1 (555) 123-4567" class="input input-bordered w-full" />
+            </div>
+            <div class="form-control mb-4">
+              <label class="label">
+                <span class="label-text text-white md:text-lg">Subject</span>
+              </label>
+              <InputSelect class="select select-bordered w-full" required @bind-Value="@contact.Subject">
+                <option disabled selected>Select a subject</option>
+                <option>Booking Inquiry</option>
+                <option>Collaboration</option>
+                <option>General Question</option>
+                <option>Other</option>
+              </InputSelect>
+            </div>
+            <div class="form-control mb-6">
+              <label class="label">
+                <span class="label-text text-white md:text-lg">Message</span>
+              </label>
+              <InputTextArea @bind-Value="@contact.ClientMessage" class="textarea textarea-bordered h-32 md:h-40 w-full lg:w-full" placeholder="Tell me more about your inquiry..." required></InputTextArea>
+            </div>
+            <button type="submit" class="btn bg-orange-400 hover:bg-orange-500 text-black w-full border-none text-base md:text-lg cursor-pointer">Send Message</button>
+          </EditForm>
+        </div>
+      </div>
+    </div>
   </div>
-  <div class="mb-3">
-    <label for="exampleInputPassword1" class="form-label">Password</label>
-    <input type="password" class="form-control" id="exampleInputPassword1">
-  </div>
-  <div class="mb-3 form-check">
-    <input type="checkbox" class="form-check-input" id="exampleCheck1">
-    <label class="form-check-label" for="exampleCheck1">Check me out</label>
-  </div>
-  <button type="submit" class="btn btn-primary">Submit</button>
-</form>
+  <dialog id="SuccessModal" class="modal">
+    <div class="modal-box border-2 border-base-200">
+      <h3 class="font-bold text-xl md:text-2xl text-orange-400 mb-4">Message Sent!</h3>
+      <p class="py-4 text-base md:text-lg">Thank you for reaching out! I'll get back to you as soon as possible.</p>
+      <div class="modal-action">
+        <form method="dialog">
+          <button class="btn bg-orange-400 hover:bg-orange-500 text-black border-none cursor-pointer">Close</button>
+        </form>
+      </div>
+    </div>
+    <form method="dialog" class="modal-backdrop">
+      <button>close</button>
+    </form>
+  </dialog>
+  <dialog id="ErrorModal" class="modal">
+    <div class="modal-box border-2 border-base-200">
+      <h3 class="font-bold text-xl md:text-2xl text-error mb-4">Oops! Something went wrong</h3>
+      <p class="py-4 text-base md:text-lg">There was an error sending your message. Please try again later or contact me directly via email.</p>
+      <div class="modal-action">
+        <form method="dialog">
+          <button class="btn bg-orange-400 hover:bg-orange-500 text-black border-none cursor-pointer">Close</button>
+        </form>
+      </div>
+    </div>
+    <form method="dialog" class="modal-backdrop">
+      <button>close</button>
+    </form>
+  </dialog>

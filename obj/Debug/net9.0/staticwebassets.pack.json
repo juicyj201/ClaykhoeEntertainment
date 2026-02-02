@@ -5,28 +5,12 @@
       "PackagePath": "staticwebassets\\_framework\\blazor.webassembly.js"
     },
     {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\obj\\Debug\\net9.0\\scopedcss\\bundle\\ClaykhoeEnt.styles.css",
-      "PackagePath": "staticwebassets\\ClaykhoeEnt.styles.css"
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\appsettings.json",
+      "PackagePath": "staticwebassets\\appsettings.json"
     },
     {
       "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\css\\app.css",
       "PackagePath": "staticwebassets\\css\\app.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\favicon.png",
-      "PackagePath": "staticwebassets\\favicon.png"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\icon-192.png",
-      "PackagePath": "staticwebassets\\icon-192.png"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\icon-2.png",
-      "PackagePath": "staticwebassets\\icon-2.png"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\icon-3.png",
-      "PackagePath": "staticwebassets\\icon-3.png"
     },
     {
       "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\index.html",
@@ -37,180 +21,8 @@
       "PackagePath": "staticwebassets\\js\\main.js"
     },
     {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
-    },
-    {
-      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
-      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\loading-icon.png",
+      "PackagePath": "staticwebassets\\loading-icon.png"
     },
     {
       "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\main-icon-dark.png",
@@ -219,6 +31,166 @@
     {
       "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\main-icon-light.png",
       "PackagePath": "staticwebassets\\main-icon-light.png"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\alex-brush\\AlexBrush-Regular.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\alex-brush\\AlexBrush-Regular.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\alex-brush\\FONTLOG.txt",
+      "PackagePath": "staticwebassets\\resources\\fonts\\alex-brush\\FONTLOG.txt"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\alex-brush\\OFL.txt",
+      "PackagePath": "staticwebassets\\resources\\fonts\\alex-brush\\OFL.txt"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\great-vibes\\GreatVibes-Regular.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\great-vibes\\GreatVibes-Regular.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\great-vibes\\OFL.txt",
+      "PackagePath": "staticwebassets\\resources\\fonts\\great-vibes\\OFL.txt"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-Black.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-Black.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-BlackItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-Bold.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-Bold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-BoldItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-Hairline.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-Hairline.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-HairlineItalic.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-HairlineItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-Heavy.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-Heavy.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-HeavyItalic.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-HeavyItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-Italic.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-Italic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-Light.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-Light.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-LightItalic.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-LightItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-Medium.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-Medium.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-MediumItalic.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-MediumItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-Regular.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-Regular.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-Semibold.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-Semibold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-SemiboldItalic.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-SemiboldItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-Thin.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-Thin.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\Lato-ThinItalic.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\Lato-ThinItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\OFL.txt",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\OFL.txt"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\lato\\README.txt",
+      "PackagePath": "staticwebassets\\resources\\fonts\\lato\\README.txt"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\parisienne\\OFL.txt",
+      "PackagePath": "staticwebassets\\resources\\fonts\\parisienne\\OFL.txt"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\parisienne\\Parisienne-Regular.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\parisienne\\Parisienne-Regular.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\pinyon-script\\FONTLOG.txt",
+      "PackagePath": "staticwebassets\\resources\\fonts\\pinyon-script\\FONTLOG.txt"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\pinyon-script\\OFL.txt",
+      "PackagePath": "staticwebassets\\resources\\fonts\\pinyon-script\\OFL.txt"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\pinyon-script\\PinyonScript-Regular.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\pinyon-script\\PinyonScript-Regular.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\rosehot\\ReadMe.rtf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\rosehot\\ReadMe.rtf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\rosehot\\Rosehot prievew.pdf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\rosehot\\Rosehot prievew.pdf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\rosehot\\Rosehot.ttf",
+      "PackagePath": "staticwebassets\\resources\\fonts\\rosehot\\Rosehot.ttf"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\rosehot\\Rosehot_1.jpg",
+      "PackagePath": "staticwebassets\\resources\\fonts\\rosehot\\Rosehot_1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\rosehot\\Rosehot_2.jpg",
+      "PackagePath": "staticwebassets\\resources\\fonts\\rosehot\\Rosehot_2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\rosehot\\Rosehot_3.jpg",
+      "PackagePath": "staticwebassets\\resources\\fonts\\rosehot\\Rosehot_3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\rosehot\\Rosehot_4.jpg",
+      "PackagePath": "staticwebassets\\resources\\fonts\\rosehot\\Rosehot_4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\rosehot\\Rosehot_5.jpg",
+      "PackagePath": "staticwebassets\\resources\\fonts\\rosehot\\Rosehot_5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\rosehot\\Rosehot_6.jpg",
+      "PackagePath": "staticwebassets\\resources\\fonts\\rosehot\\Rosehot_6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\fonts\\rosehot\\Rosehot_7.jpg",
+      "PackagePath": "staticwebassets\\resources\\fonts\\rosehot\\Rosehot_7.jpg"
     },
     {
       "Id": "C:\\Users\\joshu\\Code\\ClaykhoeEntertainment\\ClaykhoeEnt\\wwwroot\\resources\\ogg\\1.ogg",

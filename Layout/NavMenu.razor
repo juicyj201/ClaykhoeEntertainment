@@ -1,51 +1,64 @@
 ﻿@inject NavigationManager navMan
+@inject IJSRuntime JS
 
-<nav class="jDe9Eg" style="background-color: rgb(255, 255, 255); top: 0px;">
-  <button class="navbar-toggler navbar-expand" @onclick="ToggleNavMenu" />
-    
-  
-  <ul class="DBPC9g">
-    @* <li class="KJpqkQ kWEHHA _7QzcfA pt-10 mt-10">
-      <a class="" href="/" draggable="false" role="menuitem">
-        <span style="font-family: YAFdJvwa-l0_0, -apple-system, BlinkMacSystemFont, sans-serif;">
-          <img src="/icon-3.png" class="pt-10 mt-10" width="100%" height="100%">
-        </span>
-      </a>
-    </li> *@
-    <li style="color: rgb(48, 66, 84);" class="KJpqkQ kWEHHA _7QzcfA">
-      <a class="Ej7lEg G0_5vg pTsp_A _3bC2IQ" href="/" draggable="false" role="menuitem">
-        <span style="font-family: YAFdJvwa-l0_0, -apple-system, BlinkMacSystemFont, sans-serif;">
-          ClayKhoe Entertainment
-        </span>
-      </a>
-    </li>
-    
-    <li style="color: rgb(48, 66, 84);" class="KJpqkQ kWEHHA">
-      <a class="Ej7lEg G0_5vg pTsp_A _3bC2IQ" href="/Performances" draggable="false" role="menuitem">
-        <span style="font-family: YAFdJvwa-l0_0, -apple-system, BlinkMacSystemFont, sans-serif;">
-          Performances
-        </span>
-      </a>
-    </li>
-    <li style="color: rgb(48, 66, 84);" class="KJpqkQ kWEHHA">
-      <a class="Ej7lEg G0_5vg pTsp_A _3bC2IQ" href="/Contact" draggable="false" role="menuitem">
-        <span style="font-family: YAFdJvwa-l0_0, -apple-system, BlinkMacSystemFont, sans-serif;">
-          Contact Clayton
-        </span>
-      </a>
-    </li>
-    <!--Add security such as login for this section-->
-    <li style="color: rgb(48, 66, 84);" class="KJpqkQ kWEHHA">
-      <a class="Ej7lEg G0_5vg pTsp_A _3bC2IQ" href="/Upload" draggable="false" role="menuitem">
-        <span style="font-family: YAFdJvwa-l0_0, -apple-system, BlinkMacSystemFont, sans-serif;">
-          Upload
-        </span>
-      </a>
-    </li>
-  </ul>
-</nav>
+<nav class="navbar bg-base-100 shadow-lg sticky top-0 z-50">
+    <div class="navbar-start">
+      <div class="dropdown">
+        <label tabindex="0" class="btn btn-ghost lg:hidden cursor-pointer">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+          </svg>
+        </label>
+        <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+          <li><a href="/Performances" class="cursor-pointer" @onclick="@(() => UpdateActivePage("gallery"))">Performances</a></li>
+          <li><a href="/Contact" class="cursor-pointer" @onclick="@(() => UpdateActivePage("contact"))">Contact</a></li>
+          <li><a href="/Upload" class="cursor-pointer" @onclick="@(() => UpdateActivePage("upload"))">Upload</a></li>
+        </ul>
+      </div>
+      <a href="/" @onclick="@(() => UpdateActivePage("home"))" class="btn btn-ghost text-2xl bold text-orange-400 cursor-pointer font-[lato]">
+      <span>Claykhoe Entertainment</span></a>
+    </div>
+    <div class="navbar-end hidden lg:flex">
+      <ul class="menu menu-horizontal px-1">
+        <li><a href="/Performances" class="cursor-pointer" @onclick="@(() => UpdateActivePage("gallery"))">Performances</a></li>
+        <li><a href="/Contact" class="cursor-pointer" @onclick="@(() => UpdateActivePage("contact"))">Contact</a></li>
+        <li><a href="/Upload" class="cursor-pointer" @onclick="@(() => UpdateActivePage("upload"))">Upload</a></li>
+      </ul>
+    </div>
+  </nav>
+@code 
+{
+  bool activeHome = true;
+  bool activeGallery = false;
+  bool activeContact = false;
+  bool activeUpload = false;
 
-@code {
-  private bool toggled = false;
-  private void ToggleNavMenu() => toggled = !toggled;
+  private void UpdateActivePage(string page) {
+    switch(page){
+      case "home":
+        activeHome = true;
+        activeGallery = false;
+        activeContact = false;
+        activeUpload = false;
+        break;
+      case "gallery":
+        activeHome = false;
+        activeGallery = true;
+        activeContact = false;
+        activeUpload = false;
+        break;
+      case "contact":
+        activeHome = false;
+        activeGallery = false;
+        activeContact = true;
+        activeUpload = false;
+        break;
+      case "upload":
+        activeHome = false;
+        activeGallery = false;
+        activeContact = false;
+        activeUpload = true;
+        break;       
+    }
+  } 
 }

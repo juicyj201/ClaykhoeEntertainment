@@ -1,0 +1,11 @@
+C:\Users\joshu\Code\ClaykhoeEntertainment\ClaykhoeEnt\obj\Release\net9.0\wasm\for-publish\aot-in\Microsoft.Extensions.Options.dll
+6D76E782-5828-473D-8166-6A15EA9151CA
+6000001
+6000002
+6000003
+6000014
+6000041
+6000042
+6000043
+6000048
+6000049

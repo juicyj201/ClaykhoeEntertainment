@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ClaykhoeEnt")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+33f00e09d3b5d37304e432a5a75a235ecbee0138")]
 [assembly: System.Reflection.AssemblyProductAttribute("ClaykhoeEnt")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ClaykhoeEnt")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

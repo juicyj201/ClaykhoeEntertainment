@@ -1,0 +1,26 @@
+@inject IJSRuntime JS
+
+<button class="hover:bg-base-300 orange-400" @onclick="@(() => CopyToClipboard())"><span class="fa fa-copy"></span> Copy info</button>
+
+@if (showSuccess)
+{
+    <div @onclick="@(() => showSuccess = !showSuccess)" class="fixed inset-0 grid place-items-center bg-black/30 z-50">
+        <div class="bg-white text-green-500 p-8 rounded-lg shadow-xl">
+            ✓ Copied successfully!
+        </div>
+    </div>
+}
+
+@code {
+    private string Text { get; set; } = "E-mail: ccupido631@gmail.com; Phone: 0687005831; Studio: Valley Street 475, Mossel Bay, Western Cape, South Africa";
+    private bool showSuccess = false;
+
+    private async Task CopyToClipboard()
+    {
+        await JS.InvokeVoidAsync("navigator.clipboard.writeText", Text);
+
+        showSuccess = true;
+        await Task.Delay(5000);
+        showSuccess = false;
+    }
+}

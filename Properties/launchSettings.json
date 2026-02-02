@@ -17,6 +17,7 @@
       "launchBrowser": true,
       "inspectUri": "{wsProtocol}://{url.hostname}:{url.port}/_framework/debug/ws-proxy?browser={browserInspectUri}",
       "applicationUrl": "https://localhost:7209;http://localhost:5014",
+      "applicationUrlDev": "https://claykhoe.co.za",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       }

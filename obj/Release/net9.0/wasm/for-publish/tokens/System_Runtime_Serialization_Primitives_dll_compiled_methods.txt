@@ -1,0 +1,3 @@
+C:\Users\joshu\Code\ClaykhoeEntertainment\ClaykhoeEnt\obj\Release\net9.0\wasm\for-publish\aot-in\System.Runtime.Serialization.Primitives.dll
+472436B9-CB12-408A-8BE4-11C37FF3971D
+6000001

@@ -1,0 +1,3 @@
+C:\Users\joshu\Code\ClaykhoeEntertainment\ClaykhoeEnt\obj\Release\net9.0\wasm\for-publish\aot-in\Microsoft.Extensions.Configuration.Abstractions.dll
+1878A321-5419-4B70-A49F-2D0F3F760B94
+6000002

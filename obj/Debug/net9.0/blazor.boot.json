@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "ClaykhoeEnt",
   "resources": {
-    "hash": "sha256-v/T3OBP+4AXXRfBMD4VjwfIdJaosaONk9bhmTqdL1wM=",
+    "hash": "sha256-Td5cuBWTp7okNF8LyH4/D5a7RxN9NCT3N+hLrkm/23A=",
     "fingerprinting": {
       "Microsoft.AspNetCore.Authorization.qe23mgxr71.wasm": "Microsoft.AspNetCore.Authorization.wasm",
       "Microsoft.AspNetCore.Components.flveird317.wasm": "Microsoft.AspNetCore.Components.wasm",
@@ -23,8 +23,13 @@
       "Microsoft.Extensions.Logging.Abstractions.w8ltos2ii6.wasm": "Microsoft.Extensions.Logging.Abstractions.wasm",
       "Microsoft.Extensions.Options.olt0jsk54c.wasm": "Microsoft.Extensions.Options.wasm",
       "Microsoft.Extensions.Primitives.3sx0y6ui4u.wasm": "Microsoft.Extensions.Primitives.wasm",
+      "Microsoft.IdentityModel.Abstractions.0urlofobre.wasm": "Microsoft.IdentityModel.Abstractions.wasm",
+      "Microsoft.IdentityModel.JsonWebTokens.nwv2x1v2j4.wasm": "Microsoft.IdentityModel.JsonWebTokens.wasm",
+      "Microsoft.IdentityModel.Logging.7cdn7bjvei.wasm": "Microsoft.IdentityModel.Logging.wasm",
+      "Microsoft.IdentityModel.Tokens.rwcag7bch4.wasm": "Microsoft.IdentityModel.Tokens.wasm",
       "Microsoft.JSInterop.sk08br83jz.wasm": "Microsoft.JSInterop.wasm",
       "Microsoft.JSInterop.WebAssembly.fkdz83fr0b.wasm": "Microsoft.JSInterop.WebAssembly.wasm",
+      "System.IdentityModel.Tokens.Jwt.56vvh56j2v.wasm": "System.IdentityModel.Tokens.Jwt.wasm",
       "Microsoft.CSharp.42nruzkdkt.wasm": "Microsoft.CSharp.wasm",
       "Microsoft.VisualBasic.Core.4bggtv24el.wasm": "Microsoft.VisualBasic.Core.wasm",
       "Microsoft.VisualBasic.4vzo9ck06b.wasm": "Microsoft.VisualBasic.wasm",
@@ -195,23 +200,23 @@
       "netstandard.jgp13znru0.wasm": "netstandard.wasm",
       "System.Private.CoreLib.f5mfssf3vz.wasm": "System.Private.CoreLib.wasm",
       "dotnet.js": "dotnet.js",
-      "dotnet.native.noby4tlk4d.js": "dotnet.native.js",
-      "dotnet.native.qe75a9vfqn.wasm": "dotnet.native.wasm",
       "dotnet.runtime.9o45ky8ejm.js": "dotnet.runtime.js",
       "icudt_CJK.tjcz0u77k5.dat": "icudt_CJK.dat",
       "icudt_EFIGS.tptq2av103.dat": "icudt_EFIGS.dat",
       "icudt_no_CJK.lfu7j35m59.dat": "icudt_no_CJK.dat",
-      "ClaykhoeEnt.84q8rrxfzw.wasm": "ClaykhoeEnt.wasm",
-      "ClaykhoeEnt.oiemtrch40.pdb": "ClaykhoeEnt.pdb"
+      "dotnet.native.usm2u4zs64.wasm": "dotnet.native.wasm",
+      "dotnet.native.0v3djwxmfc.js": "dotnet.native.js",
+      "ClaykhoeEnt.r18n8khnfn.wasm": "ClaykhoeEnt.wasm",
+      "ClaykhoeEnt.l6amh6gzwl.pdb": "ClaykhoeEnt.pdb"
     },
     "jsModuleNative": {
-      "dotnet.native.noby4tlk4d.js": "sha256-p9eEzXhQIsI0a5bBJhfzW15iRafgplTxT8XrO5FiH9o="
+      "dotnet.native.0v3djwxmfc.js": "sha256-zFeuL1LOKfMFLTejxPCuaNdSUqaRhOoLUSszNOQzPhI="
     },
     "jsModuleRuntime": {
       "dotnet.runtime.9o45ky8ejm.js": "sha256-6QIZYgG+ftoT9N1H1EEJeXIhD/qbKqEcnmawDskiwdI="
     },
     "wasmNative": {
-      "dotnet.native.qe75a9vfqn.wasm": "sha256-Po2dalLvTpf5jAS+jt0TzuBYybYiL1F6qAacZJ8UAdo="
+      "dotnet.native.usm2u4zs64.wasm": "sha256-EoL+yHbLfOWKRMSWamBzgGfqus6KefWLuajy5vyugXY="
     },
     "icu": {
       "icudt_CJK.tjcz0u77k5.dat": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -219,10 +224,6 @@
       "icudt_no_CJK.lfu7j35m59.dat": "sha256-L7sV7NEYP37/Qr2FPCePo5cJqRgTXRwGHuwF5Q+0Nfs="
     },
     "coreAssembly": {
-      "System.Runtime.InteropServices.JavaScript.2fk83jnq2u.wasm": "sha256-XhjEQgyuvVVNDlut/M5ewXilWwBm38fT0VxNZ3tJucU=",
-      "System.Private.CoreLib.f5mfssf3vz.wasm": "sha256-41nae2p7dygOHEv3upnee/kVsa3Dg6SHV+ePzgy66j0="
-    },
-    "assembly": {
       "Microsoft.AspNetCore.Authorization.qe23mgxr71.wasm": "sha256-8hTdrmR59LAJRrDu8LLRlNn641/iWIAjzG1GcCsAhR0=",
       "Microsoft.AspNetCore.Components.flveird317.wasm": "sha256-jTpt9y+Fzn6JeLtdS0PwW+fzVCyw2aJ8kFuDQAMFdcE=",
       "Microsoft.AspNetCore.Components.Forms.thhw8cz9wu.wasm": "sha256-b7dkg8tMPT2fEN10cgvga1DuG4BElomG5PE4E8Bv5B8=",
@@ -243,8 +244,13 @@
       "Microsoft.Extensions.Logging.Abstractions.w8ltos2ii6.wasm": "sha256-0Li+Npjfqm0UOGg+cuY4IHu1go7jcx7Cv4LelkoaOrU=",
       "Microsoft.Extensions.Options.olt0jsk54c.wasm": "sha256-3PjZLNn1QDw4xJynYcaTjuRXiZAvvaWB/HHjrz8VVv8=",
       "Microsoft.Extensions.Primitives.3sx0y6ui4u.wasm": "sha256-A0WIty9B3GNUBtsykg0eb3kD47r0/Cpfk8q1Ei8ECrc=",
+      "Microsoft.IdentityModel.Abstractions.0urlofobre.wasm": "sha256-KHQvHzDTRrdY7A4bKp7ofBhf3AHfM/K7/awo/3GoYkw=",
+      "Microsoft.IdentityModel.JsonWebTokens.nwv2x1v2j4.wasm": "sha256-B+M8ohLiqc0UoaBqSDFeQY2bc0YCH/KpMuBh4Mt7UxU=",
+      "Microsoft.IdentityModel.Logging.7cdn7bjvei.wasm": "sha256-RwbHvotorpw/YaHc8phN0dcOakrKUm2K/aZm8FQrks8=",
+      "Microsoft.IdentityModel.Tokens.rwcag7bch4.wasm": "sha256-25tdx0wnLQFA0Tz5OBCMFabyDGlSJe92veJNsMgBlZk=",
       "Microsoft.JSInterop.sk08br83jz.wasm": "sha256-FNS+xvA0GFiM2CVWHljv47AO+crkl0V7XiidkkMbVSw=",
       "Microsoft.JSInterop.WebAssembly.fkdz83fr0b.wasm": "sha256-kSwbIGuYmzrEilFXnLY8mKBXXFQtVXKAF/Qa323+Fnk=",
+      "System.IdentityModel.Tokens.Jwt.56vvh56j2v.wasm": "sha256-c0tJ99qOwM+boA4KhHTgekVS0+vaHgkKeKgW2pbkBLU=",
       "Microsoft.CSharp.42nruzkdkt.wasm": "sha256-fHdXMBuT8VQwuYPTLam5h48nseyD1A8h24mSMdjXZyA=",
       "Microsoft.VisualBasic.Core.4bggtv24el.wasm": "sha256-cBBKlOfrEV/1xfjZwNxoPGwo7K7q5v6X2LqgawuJ/Vk=",
       "Microsoft.VisualBasic.4vzo9ck06b.wasm": "sha256-kGQHJNyOxVUzH6Ci/S8DxZPUjWwI7HFdStMiLRfvWDw=",
@@ -350,6 +356,7 @@
       "System.Runtime.CompilerServices.VisualC.3p4mn0ysh7.wasm": "sha256-uafmeKGDofHtfnWdaLlXCEyBRmWr4ocT40PIx4bkODw=",
       "System.Runtime.Extensions.hqrbzmad40.wasm": "sha256-KVy3Au7zzbxAXw64cSdWoQda+/SyN4CFaA4OOpmTN/c=",
       "System.Runtime.Handles.094lsx5f6b.wasm": "sha256-PCfRJbHhHO2l7JI8TPnhjD57TbuMdc2lcy1GolvS/t8=",
+      "System.Runtime.InteropServices.JavaScript.2fk83jnq2u.wasm": "sha256-XhjEQgyuvVVNDlut/M5ewXilWwBm38fT0VxNZ3tJucU=",
       "System.Runtime.InteropServices.RuntimeInformation.zk7cyjozjl.wasm": "sha256-nYASmt+A+meSBicMRy6t4RJMXkeYPocbQYhud/qOBb0=",
       "System.Runtime.InteropServices.ow07zn60hq.wasm": "sha256-qOBxhbyzYHSJJvCvrJYMLYaQqMCAw1CKKEAsfleNJxE=",
       "System.Runtime.Intrinsics.abl8jzy2z5.wasm": "sha256-GuNaJIl6lnC9lk4Q2iLg6dRLzSugGh44/uidf/eQNw0=",
@@ -412,14 +419,19 @@
       "WindowsBase.i7qip04bb5.wasm": "sha256-Lg5W8BM50Cpl1dgTrG9RQOrBRKOJq6H1t5sH3yf4KDU=",
       "mscorlib.ijjuvl21w4.wasm": "sha256-ku4DyQX7IfTdwPwDlrz9odvCs4mrgsJl0fNaqY56KOI=",
       "netstandard.jgp13znru0.wasm": "sha256-I7arRnyxWh5PItslQKjzLIG7EpohJACm7p/7K8eD0YA=",
-      "ClaykhoeEnt.84q8rrxfzw.wasm": "sha256-OE0z4btr6M8Yuy7M5S9y4JTVUIZm3s2dN+sMTMn/9A4="
+      "System.Private.CoreLib.f5mfssf3vz.wasm": "sha256-41nae2p7dygOHEv3upnee/kVsa3Dg6SHV+ePzgy66j0=",
+      "ClaykhoeEnt.r18n8khnfn.wasm": "sha256-fzBlvuLkQK4qphRDpwGl0EzV5KgZcseenr/GHKGFm5o="
     },
-    "pdb": {
-      "ClaykhoeEnt.oiemtrch40.pdb": "sha256-AHxhoEcE52NauKv/xastC8gfNerA2B4ADETrbvdIt2Y="
+    "assembly": {},
+    "corePdb": {
+      "ClaykhoeEnt.l6amh6gzwl.pdb": "sha256-DSb7+swxwzhXgTcxwxHjr9C4GIF3Y2zrJ3HgcjvNoEM="
     }
   },
   "cacheBootResources": true,
   "debugLevel": -1,
+  "appsettings": [
+    "../appsettings.json"
+  ],
   "globalizationMode": "sharded",
   "extensions": {
     "blazor": {}

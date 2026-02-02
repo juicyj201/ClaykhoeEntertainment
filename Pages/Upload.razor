@@ -1,50 +1,170 @@
 @page "/Upload"
 
+@using ClaykhoeEnt.Models
+@using ClaykhoeEnt.Services
+@inject HttpClient client
+@inject IAdminService service
+@inject IJSRuntime js
+@inject NavigationManager navMan
+@inject SecureTokenStorage tokenStorage
+@inject AuthService Auth
+@inject IConfiguration config
+
 <PageTitle>Upload images or videos</PageTitle>
 
-<section id="PBcpQx3NkrD0dQjm" class="rGeu6w" style="background-color: rgb(210, 127, 40);" data-scroll-ready="true">
-  <div>
-    <div class="_8jGYJw" style="width: 1677px; height: 768px;">
-      <div class="fMSICA h517IA" aria-hidden="false">
-        <div class="_5yhCRQ">
-          <div class="onhyOQ" style="width: 1677px; height: 768px; align-items: center;">
-            <div class="twbtjQ">
-              <div class="GDnEHQ" style="width: 1677px; height: 768px; background-color: rgb(255, 255, 255);">
-                <div class="o2Yl2g">
-                  <div class="_mXnjA" style="width: 1677px; height: 768px;" lang="en">
-                    <div class="_6t4CHA">
-                      <div class="a26Xuw">
-                        <div class="fbzKiw" style="background: rgb(210, 127, 40);">
-                        </div>
-                      </div>
-                    </div>
-                    <div style="position: absolute; top: 76.8px; left: 0px; width: 1523.4px; height: 614.4px;">
-                    </div>
-
-                    <div class="wrapper">
-                      <div class="container">
-                        <h1>Upload a file</h1>
-                        <div class="upload-container">
-                          <div class="border-container">
-                            <div class="icons fa-4x">
-                              <i class="fas fa-file-image" data-fa-transform="shrink-3 down-2 left-6 rotate--45"></i>
-                              <i class="fas fa-file-alt" data-fa-transform="shrink-2 up-4"></i>
-                              <i class="fas fa-file-pdf" data-fa-transform="shrink-3 down-2 right-6 rotate-45"></i>
-                            </div>
-                            <!--<input type="file" id="file-upload">-->
-                            <p>Drag and drop files here, or 
-                              <a href="#" id="file-browser">browse</a> your computer/phone.</p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+@if(IsUserAuthenticated)
+{
+<div class="min-h-screen flex items-center justify-center px-4 py-12">
+    <div class="w-full max-w-3xl">
+      <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-8 text-orange-400">Upload Performance Video</h1>
+      <p class="text-center text-gray-300 mb-12 text-base md:text-lg">Share your performances with your audience</p>
+      <div class="card bg-base-100 shadow-2xl">
+        <div class="card-body p-6 md:p-8 lg:p-10">
+          <EditForm id="uploadForm" EditContext="@editContext" OnValidSubmit="@UploadVideo" OnInvalidSubmit="@Clear">
+            <DataAnnotationsValidator />
+            <div class="form-control mb-6">
+              <label class="label">
+                <span class="label-text text-base md:text-lg">Video File</span>
+              </label>
+              
+              <div class="border-2 border-dashed border-orange-400 rounded-lg p-8 md:p-12 text-center cursor-pointer hover:bg-base-200 transition-colors">
+                <InputFile OnChange="OnVideoChange" id="fileInput" accept="video/*" class="hidden" required /> 
+                <label for="fileInput" id="dropZone" class="">
+                  @if(video == null)
+                  {
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 md:h-20 md:w-20 mx-auto mb-4 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                    </svg>
+                    <p class="text-lg md:text-xl font-semibold mb-2">Drag & Drop your video here</p>
+                    <p class="text-sm md:text-base text-gray-400 mb-4">or click to browse files</p>
+                    <p class="text-xs md:text-sm text-gray-500">Supported formats: MP4, MOV, AVI (Max 500MB)</p>    
+                  }
+                  else if(video != null)
+                  {
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="h-16 w-16 md:h-20 md:w-20 mx-auto mb-4 text-orange-400 bi bi-camera-reels" viewBox="0 0 16 16" stroke="currentColor">
+                      <path d="M6 3a3 3 0 1 1-6 0 3 3 0 0 1 6 0M1 3a2 2 0 1 0 4 0 2 2 0 0 0-4 0"/>
+                      <path d="M9 6h.5a2 2 0 0 1 1.983 1.738l3.11-1.382A1 1 0 0 1 16 7.269v7.462a1 1 0 0 1-1.406.913l-3.111-1.382A2 2 0 0 1 9.5 16H2a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm6 8.73V7.27l-3.5 1.555v4.35zM1 8v6a1 1 0 0 0 1 1h7.5a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1"/>
+                      <path d="M9 6a3 3 0 1 0 0-6 3 3 0 0 0 0 6M7 3a2 2 0 1 1 4 0 2 2 0 0 1-4 0"/>
+                    </svg>
+                    <p class="text-lg md:text-xl font-semibold mb-2">@(video.Name)</p>
+                    <p class="text-sm md:text-base text-gray-400 mb-4">@((video.Size / 1048576.0).ToString("0.00") + " MB")</p>
+                    <p class="text-xs md:text-sm text-gray-500">@(video.ContentType)</p>
+                  }
+                </label>
               </div>
             </div>
-          </div>
+            <div class="form-control mb-4">
+              <label class="label">
+                <span class="label-text text-base md:text-lg">Video Title</span>
+              </label>
+              <InputText @bind-Value="@file.Title" placeholder="e.g., Summer Concert 2024" class="input input-bordered w-full" required />
+            </div>
+            <div class="form-control mb-6">
+              <label class="label">
+                <span class="label-text text-base md:text-lg">Description</span>
+              </label>
+              <div>
+                <InputTextArea @bind-Value="@file.Description" class="textarea textarea-bordered h-32 md:h-40 w-full lg:w-full" placeholder="Give a description about this performance..." required></InputTextArea>
+              </div>
+            </div>
+            <button type="submit" class="btn bg-orange-400 hover:bg-orange-500 text-black w-full border-none text-base md:text-lg cursor-pointer">Upload Video</button>
+          </EditForm>
         </div>
       </div>
     </div>
   </div>
-</section>
+  <dialog id="UploadSuccessModal" class="modal">
+    <div class="modal-box border-2 border-base-200">
+      <h3 class="font-bold text-xl md:text-2xl text-orange-400 mb-4">Upload Successful!</h3>
+      <p class="py-4 text-base md:text-lg">Your video has been uploaded successfully and will be reviewed shortly before being added to the gallery.</p>
+      <div class="modal-action">
+        <form method="dialog">
+          <button class="btn bg-orange-400 hover:bg-orange-500 text-black border-none cursor-pointer">Close</button>
+        </form>
+      </div>
+    </div>
+    <form method="dialog" class="modal-backdrop">
+      <button>close</button>
+    </form>
+  </dialog>
+  <dialog id="UploadErrorModal" class="modal">
+    <div class="modal-box border-2 border-base-200">
+      <h3 class="font-bold text-xl md:text-2xl text-error mb-4">Oops! Something went wrong with your upload</h3>
+      <p class="py-4 text-base md:text-lg">There was an error uploading your video. Please check your file size and format, then try again.</p>
+       <div class="modal-action">
+        <form method="dialog">
+          <button class="btn bg-orange-400 hover:bg-orange-500 text-black border-none cursor-pointer">Close</button>
+        </form>
+      </div>
+    </div>
+    <form method="dialog" class="modal-backdrop">
+      <button>close</button>
+    </form>
+  </dialog>
+}
+else
+{
+  <!-- Decorative Header -->
+  <div class="min-h-screen flex items-center justify-center px-4 py-12">
+    <div class="w-full max-w-3xl">
+            
+            <!-- Form Content -->
+            <div class="px-6 py-8 md:p-8 bg-base-100">
+                <form id="loginForm" class="space-y-6" onsubmit="@GotoLogin">
+                    <!-- Username Field -->
+                    <div class="form-control">
+                        <label for="username" class="label">
+                            <span class="label-text text-base md:text-lg"></span>Username
+                        </label>
+                        <div class="relative">
+                            <input @bind-value="@name"
+                                type="text" 
+                                id="username" 
+                                name="username"
+                                required
+                                placeholder="Enter your username"
+                                class="w-full px-4 py-3 pl-10 border border-gray-300 rounded-lg focus:outline-none input-focus text-base transition-all duration-200"
+                            >
+                            <div class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-1">Use your username</p>
+                    </div>
+                    
+                    <!-- Password Field -->
+                    <div class="form-control">
+                        <label for="password" class="label">
+                            <span class="label-text text-base md:text-lg"></span>Password
+                        </label>
+                        <div class="relative">
+                            <input @bind-value="@pass"
+                                type="password" 
+                                id="password" 
+                                name="password"
+                                required
+                                placeholder="Enter your password"
+                                class="w-full px-4 py-3 pl-10 border border-gray-300 rounded-lg focus:outline-none input-focus text-base transition-all duration-200"
+                            >
+                            <div class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400">
+                                <i class="fas fa-lock"></i>
+                            </div>
+                            <!-- Toggle password visibility -->
+                            <button type="button" id="togglePassword" onClick="() => togglePassword('togglePassword');" class="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-blue-600">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Remember Me & Submit -->
+                    <div class="flex items-center justify-between">
+                        <button type="submit" class="bg-gradient-to-r from-blue-600 to-indigo-700 hover:from-blue-700 hover:to-indigo-800 text-white font-medium py-3 px-6 rounded-lg btn-transition focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
+                            Sign In
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+          </div>
+        </div>
+} 
